@@ -138,6 +138,7 @@ function draw() {
       });
     });
   } catch (error) {
+    // Reset
     GridUtils.reset();
   }
 }
